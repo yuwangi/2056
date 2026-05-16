@@ -1,0 +1,9 @@
+services:
+  hid-sim:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: hid_sim_container
+    # For a CLI tool, it will run once and exit.
+    # To keep it alive or just run a specific key:
+    command: ["F1"]
